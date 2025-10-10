@@ -78,4 +78,4 @@ const nextConfig = {
   // Users can now access the home page directly
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;
